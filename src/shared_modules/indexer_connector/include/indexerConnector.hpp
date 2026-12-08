@@ -66,6 +66,7 @@ class EXPORTED IndexerConnector final
     const bool m_useSeekDelete;
     bool m_blockedIndex {false};
     bool m_deletedIndex {false};
+    bool m_exclusiveTemplate {false};
 
     /**
      * @brief Intialize method used to load template data and initialize the index.
